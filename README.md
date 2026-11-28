@@ -209,8 +209,6 @@ PingUp uses:
 
 **V. Rachana**
 
-MCA – Full Stack Web Development
-
 **Skills:** Java | Python | JavaScript | React | Node.js | Express.js | MongoDB | AI/ML
 
 ## License
